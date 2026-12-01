@@ -11,5 +11,5 @@ permissions:
 
 jobs:
   release_tag:
-    uses: openmcp-project/build/.github/workflows/release.lib.yaml@fb182c21c5d2548d449932f3a43e065c893c7c7f # main
+    uses: openmcp-project/build/.github/workflows/release.lib.yaml@80b6dc88a84760b81417cfce30db57ac7157f7d0 # main
     secrets: inherit
