@@ -16,5 +16,4 @@ permissions:
 
 jobs:
   validate:
-    uses: openmcp-project/build/.github/workflows/go-license-check.lib.yaml@e316680ad774b847bf7da7df1962946f30d464c2 # main
-    secrets: inherit
+    uses: openmcp-project/build/.github/workflows/go-license-check.lib.yaml@f7f10854730ea019dc4e748539ce2b859e38ce23 # v1.1.1
